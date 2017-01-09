@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "b7b632e5_1a2180c6",
+        "filename": "BUILD.gn",
+        "patchSetId": 2
+      },
+      "lineNbr": 24,
+      "author": {
+        "id": 5050
+      },
+      "writtenOn": "2017-01-09T23:49:41Z",
+      "side": 1,
+      "message": "Is there any reason for creating all these source sets and then using them from static libraries rather than putting everything into static libraries directly?",
+      "revId": "12390734c611348afef66410695e162c167de03f",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": false
+    }
+  ]
+}
