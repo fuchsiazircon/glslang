@@ -16,6 +16,24 @@
       "revId": "12390734c611348afef66410695e162c167de03f",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b7b632e5_f54cdde4",
+        "filename": "BUILD.gn",
+        "patchSetId": 2
+      },
+      "lineNbr": 24,
+      "author": {
+        "id": 5350
+      },
+      "writtenOn": "2017-01-10T00:17:41Z",
+      "side": 1,
+      "message": "Removed the other toolchain, so no more separate source sets",
+      "parentUuid": "b7b632e5_1a2180c6",
+      "revId": "12390734c611348afef66410695e162c167de03f",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": false
     }
   ]
 }
