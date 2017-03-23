@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "0dda54b7_893e6299",
+        "filename": "BUILD.gn",
+        "patchSetId": 1
+      },
+      "lineNbr": 75,
+      "author": {
+        "id": 8285
+      },
+      "writtenOn": "2017-03-23T19:58:38Z",
+      "side": 1,
+      "message": "added line seems unnecessary.",
+      "revId": "ba87d7000e6a604b7b0fc5198eeed0d7a4d53b79",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": false
+    }
+  ]
+}
