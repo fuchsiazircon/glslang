@@ -66,6 +66,7 @@ static_library("glslang") {
 }
 
 static_library("OSDependent") {
+  cflags_cc = [ "-Wno-unused-variable" ]
   sources = [
     "glslang/OSDependent/Unix/ossource.cpp",
   ]
@@ -116,9 +117,9 @@ executable("spirv-remap") {
     "StandAlone/spirv-remap.cpp",
   ]
   deps = [
-    ":SPVRemapper",
     ":SPIRV",
-    ":glslang"
+    ":SPVRemapper",
+    ":glslang",
   ]
 }
 
