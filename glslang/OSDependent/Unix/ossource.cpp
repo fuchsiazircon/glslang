@@ -68,6 +68,9 @@ static void DetachThreadLinux(void *)
 // 
 void OS_CleanupThreadData(void)
 {
+#ifdef __Fuchsia__
+	// Fuchsia does not have a meaningful pthread_cancel, so just do nothing.
+#else
 #ifdef __ANDROID__
 	DetachThreadLinux(NULL);
 #else
