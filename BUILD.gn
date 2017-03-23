@@ -116,9 +116,9 @@ executable("spirv-remap") {
     "StandAlone/spirv-remap.cpp",
   ]
   deps = [
-    ":SPVRemapper",
     ":SPIRV",
-    ":glslang"
+    ":SPVRemapper",
+    ":glslang",
   ]
 }
 

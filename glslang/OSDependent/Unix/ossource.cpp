@@ -68,7 +68,7 @@ static void DetachThreadLinux(void *)
 // 
 void OS_CleanupThreadData(void)
 {
-#ifdef __ANDROID__
+#if defined(__ANDROID__) || defined(__Fuchsia__)
 	DetachThreadLinux(NULL);
 #else
 	int old_cancel_state, old_cancel_type;
