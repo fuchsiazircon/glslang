@@ -53,12 +53,13 @@ namespace glslang {
 //
 // Wrapper for Linux call to DetachThread.  This is required as pthread_cleanup_push() expects 
 // the cleanup routine to return void.
-// 
+//
+#ifndef __Fuchsia__
 static void DetachThreadLinux(void *)
 {
 	DetachThread();
 }
-
+#endif
 
 //
 // Registers cleanup handler, sets cancel type and state, and executes the thread specific
@@ -70,8 +71,7 @@ void OS_CleanupThreadData(void)
 {
 #ifdef __Fuchsia__
 	// Fuchsia does not have a meaningful pthread_cancel, so just do nothing.
-#else
-#ifdef __ANDROID__
+#elif defined(__ANDROID__)
 	DetachThreadLinux(NULL);
 #else
 	int old_cancel_state, old_cancel_type;
