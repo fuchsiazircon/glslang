@@ -66,9 +66,13 @@ static_library("glslang") {
 }
 
 static_library("OSDependent") {
+  cflags_cc = [
+    ",-Wunused-variable",
+  ]
   sources = [
     "glslang/OSDependent/Unix/ossource.cpp",
   ]
+
 }
 
 static_library("OGLCompiler") {
