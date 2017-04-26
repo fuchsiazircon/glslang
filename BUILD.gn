@@ -81,6 +81,7 @@ static_library("HLSL") {
   cflags_cc = [
     "-Wno-reorder",
     "-Wno-inconsistent-missing-override",
+    "-Wno-missing-field-initializers",
   ]
   sources = [
     "hlsl/hlslAttributes.cpp",
@@ -94,7 +95,10 @@ static_library("HLSL") {
 }
 
 static_library("SPIRV") {
-  cflags_cc = [ "-Wno-reorder" ]
+  cflags_cc = [
+    "-Wno-reorder",
+    "-Wno-missing-field-initializers",
+  ]
   sources = [
     "SPIRV/GlslangToSpv.cpp",
     "SPIRV/InReadableOrder.cpp",
