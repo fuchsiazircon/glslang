@@ -46,7 +46,11 @@
 #include <cstdio>
 #include <sys/time.h>
 
+<<<<<<< HEAD   (96909a Merge commit '2898223375d57fb3974f24e1e944bb624f67cb73' into)
 #ifdef DUMP_COUNTERS
+=======
+#if !defined(__Fuchsia__)
+>>>>>>> BRANCH (137e07 Merge pull request #1740 from ewerness-nv/callableincoming)
 #include <sys/resource.h>
 #endif
 
@@ -73,8 +77,12 @@ static void DetachThreadLinux(void *)
 //
 void OS_CleanupThreadData(void)
 {
+<<<<<<< HEAD   (96909a Merge commit '2898223375d57fb3974f24e1e944bb624f67cb73' into)
     // Fuchsia does not have a meaningful pthread_cancel.
 #if defined(__Fuchsia__) || defined(__ANDROID__)
+=======
+#if defined(__ANDROID__) || defined(__Fuchsia__)
+>>>>>>> BRANCH (137e07 Merge pull request #1740 from ewerness-nv/callableincoming)
     DetachThreadLinux(NULL);
 #else
     int old_cancel_state, old_cancel_type;
