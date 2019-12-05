@@ -144,6 +144,8 @@ source_set("glslang_sources") {
       "-Wno-implicit-fallthrough",
       "-Wno-ignored-qualifiers",
       "-Wno-unused-variable",
+      "-Wno-unknown-warning-option",
+      "-Wno-misleading-indentation",
     ]
   }
 
