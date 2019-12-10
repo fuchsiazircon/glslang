@@ -183,6 +183,8 @@ source_set("glslang_sources") {
       "-Wno-unused-variable",
       "-Wno-missing-field-initializers",
       "-Wno-newline-eof",
+      "-Wno-unknown-warning-option",
+      "-Wno-misleading-indentation",
     ]
   }
   if (is_win && !is_clang) {
