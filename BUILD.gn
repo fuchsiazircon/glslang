@@ -200,6 +200,7 @@ source_set("glslang_sources") {
 
   configs -= _configs_to_remove
   configs += _configs_to_add
+  configs += [ "//build/config:Wno-conversion" ]
 }
 
 source_set("glslang_default_resource_limits_sources") {
@@ -207,9 +208,7 @@ source_set("glslang_default_resource_limits_sources") {
     "StandAlone/ResourceLimits.cpp",
     "StandAlone/ResourceLimits.h",
   ]
-  deps = [
-    ":glslang_sources",
-  ]
+  deps = [ ":glslang_sources" ]
   public_configs = [ ":glslang_public" ]
 
   configs -= _configs_to_remove
@@ -235,13 +234,9 @@ executable("glslang_validator") {
 }
 
 executable("spirv-remap") {
-  sources = [
-    "StandAlone/spirv-remap.cpp",
-  ]
+  sources = [ "StandAlone/spirv-remap.cpp" ]
   defines = [ "ENABLE_OPT=1" ]
-  deps = [
-    ":glslang_sources",
-  ]
+  deps = [ ":glslang_sources" ]
 
   configs -= _configs_to_remove
   configs += _configs_to_add
