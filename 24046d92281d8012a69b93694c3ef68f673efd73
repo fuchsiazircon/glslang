@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "892ecc10_bfb717d5",
+        "filename": "BUILD.gn",
+        "patchSetId": 1
+      },
+      "lineNbr": 186,
+      "author": {
+        "id": 5050
+      },
+      "writtenOn": "2020-09-01T17:21:57Z",
+      "side": 1,
+      "message": "I\u0027d just add `-Wno-conversion` here, this file is sync\u0027ed with upstream glslang so we want to avoid Fuchsia-specific references if possible.",
+      "revId": "24046d92281d8012a69b93694c3ef68f673efd73",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    }
+  ]
+}
