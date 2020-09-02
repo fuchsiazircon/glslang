@@ -146,6 +146,7 @@ source_set("glslang_sources") {
       "-Wno-unused-variable",
       "-Wno-unknown-warning-option",
       "-Wno-misleading-indentation",
+      "-Wno-conversion",
     ]
   }
 
