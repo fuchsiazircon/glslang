@@ -16,6 +16,24 @@
       "revId": "aa5a447569a7ed4dd24abc368d8b6726c77f9f3f",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "1bd09d7c_5edb2cdb",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 18051
+      },
+      "writtenOn": "2020-09-17T22:01:45Z",
+      "side": 1,
+      "message": "I wouldn\u0027t really consider this an update, since 657fb934c870fbaa874804212b2fff1ea1684a1f is the version we\u0027re using in integration (you can see the changes from that version at https://fuchsia-review.googlesource.com/c/third_party/glslang/+/428474/-2..3 ).",
+      "parentUuid": "56593d5b_ad014b30",
+      "revId": "aa5a447569a7ed4dd24abc368d8b6726c77f9f3f",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": false
     }
   ]
 }
