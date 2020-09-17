@@ -34,6 +34,24 @@
       "revId": "aa5a447569a7ed4dd24abc368d8b6726c77f9f3f",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "922968f5_0c5540d8",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 31884
+      },
+      "writtenOn": "2020-09-17T22:32:11Z",
+      "side": 1,
+      "message": "Got it.  I see you\u0027re just merging in the change that Yilong had selected and is as currently pointed to by integration.",
+      "parentUuid": "1bd09d7c_5edb2cdb",
+      "revId": "aa5a447569a7ed4dd24abc368d8b6726c77f9f3f",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": false
     }
   ]
 }
