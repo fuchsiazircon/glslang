@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "20715b3d_734aa15f",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 18051
+      },
+      "writtenOn": "2020-09-17T23:09:04Z",
+      "side": 1,
+      "message": "Could you wait to submit this until the current roll into integration passes its CQ dry run? I want to make sure my merge commit didn\u0027t break anything.",
+      "revId": "509172821ccb95b89298846748dcb7fd8c163fe7",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": false
+    }
+  ]
+}
