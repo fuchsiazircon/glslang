@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "56593d5b_ad014b30",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 31884
+      },
+      "writtenOn": "2020-09-17T21:59:28Z",
+      "side": 1,
+      "message": "I\u0027m reviewing dependencies and the state of the vulkan ecosystem.  In the past, our process has been to update the repositories as a group (because of the dependencies between them), patch, then vet the collective change.",
+      "revId": "aa5a447569a7ed4dd24abc368d8b6726c77f9f3f",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": false
+    }
+  ]
+}
