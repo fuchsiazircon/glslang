@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "dc2a43b9_f8973d7d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 18051
+      },
+      "writtenOn": "2020-09-17T19:52:51Z",
+      "side": 1,
+      "message": "There are now some changes on master that aren\u0027t upstream, so we need to update master to the version with the version we\u0027re using in integration.",
+      "revId": "4debe04d37a528b761813e9cb3eb9737fd6ee6ad",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": false
+    }
+  ]
+}
