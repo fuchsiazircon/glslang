@@ -46,7 +46,7 @@
 #include <cstdio>
 #include <sys/time.h>
 
-#ifdef DUMP_COUNTERS
+#if !defined(__Fuchsia__)
 #include <sys/resource.h>
 #endif
 
@@ -73,8 +73,12 @@ static void DetachThreadLinux(void *)
 //
 void OS_CleanupThreadData(void)
 {
+<<<<<<< HEAD
     // Fuchsia does not have a meaningful pthread_cancel.
 #if defined(__Fuchsia__) || defined(__ANDROID__)
+=======
+#if defined(__ANDROID__) || defined(__Fuchsia__)
+>>>>>>> 657fb934c870fbaa874804212b2fff1ea1684a1f
     DetachThreadLinux(NULL);
 #else
     int old_cancel_state, old_cancel_type;
