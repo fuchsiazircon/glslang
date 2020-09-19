@@ -52,6 +52,8 @@ config("glslang_public") {
   include_dirs = [ "." ]
 
   defines = [ "ENABLE_HLSL=1" ]
+
+  cflags = [ "-Wno-conversion" ]
 }
 
 source_set("glslang_sources") {
@@ -183,7 +185,6 @@ source_set("glslang_sources") {
       "-Wno-sign-compare",
       "-Wno-unused-variable",
       "-Wno-unknown-warning-option",
-      "-Wno-conversion",
       "-Wno-missing-field-initializers",
       "-Wno-newline-eof",
     ]
