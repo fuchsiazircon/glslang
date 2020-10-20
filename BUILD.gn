@@ -31,6 +31,7 @@
 # ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE
 # POSSIBILITY OF SUCH DAMAGE.
 
+import("//build/python/python_action.gni")
 import("//build_overrides/glslang.gni")
 
 # Both Chromium and Fuchsia use by default a set of warning errors
@@ -46,7 +47,7 @@ if (defined(is_fuchsia_tree) && is_fuchsia_tree) {
   _configs_to_add = [ "//build/config/compiler:no_chromium_code" ]
 }
 
-action("glslang_build_info") {
+python_action("glslang_build_info") {
   script = "build_info.py"
 
   src_dir = "."
@@ -59,13 +60,13 @@ action("glslang_build_info") {
     script,
     template_file,
   ]
-  outputs = [
-    out_file
-  ]
+  outputs = [ out_file ]
   args = [
     rebase_path(src_dir, root_build_dir),
-    "-i", rebase_path(template_file, root_build_dir),
-    "-o", rebase_path(out_file, root_build_dir),
+    "-i",
+    rebase_path(template_file, root_build_dir),
+    "-o",
+    rebase_path(out_file, root_build_dir),
   ]
 }
 
@@ -290,9 +291,9 @@ executable("glslang_validator") {
   }
   defines = [ "ENABLE_OPT=1" ]
   deps = [
+    ":glslang_build_info",
     ":glslang_default_resource_limits_sources",
     ":glslang_sources",
-    ":glslang_build_info",
   ]
   public_configs = [ ":glslang_hlsl" ]
 
