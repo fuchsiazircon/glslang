@@ -47,7 +47,6 @@ if (defined(is_fuchsia_tree) && is_fuchsia_tree) {
 }
 
 action("glslang_build_info") {
-  hermetic_deps = false
   script = "build_info.py"
 
   src_dir = "."
