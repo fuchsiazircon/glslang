@@ -237,6 +237,7 @@ template("glslang_sources_common") {
         # TODO(rosasco): Fuchsia-only flags
         "-Wno-unused-variable",
         "-Wno-unknown-warning-option",
+        "-Wno-extra-semi",
 
         "-Wno-missing-field-initializers",
         "-Wno-newline-eof",
