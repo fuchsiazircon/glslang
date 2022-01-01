@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "099ad024_df894f56",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 44716
+      },
+      "writtenOn": "2022-01-01T23:21:05Z",
+      "side": 1,
+      "message": "Upstream change has been uploaded to https://github.com/KhronosGroup/glslang/pull/2852",
+      "revId": "c4b82134d92a7af1e1c7e294844b6a36a007ece6",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
