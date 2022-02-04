@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ab751dd2_179aa684",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 44716
+      },
+      "writtenOn": "2022-02-04T02:47:48Z",
+      "side": 1,
+      "message": "LGTM. Is this supported on non-Fuchsia GN builds? I wonder if we can we also upload the change to upstream repository (https://github.com/KhronosGroup/glslang).",
+      "revId": "bfb89f0bad092dc32a42a66098796d4cd4aae018",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
