@@ -16,6 +16,24 @@
       "message": "LGTM. Is this supported on non-Fuchsia GN builds? I wonder if we can we also upload the change to upstream repository (https://github.com/KhronosGroup/glslang).",
       "revId": "bfb89f0bad092dc32a42a66098796d4cd4aae018",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "752a4b14_94106324",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 24521
+      },
+      "writtenOn": "2022-02-04T05:36:52Z",
+      "side": 1,
+      "message": "The hermetic suppression stuff is not.\nThe `inputs +\u003d [ \".git/HEAD\" ]` part should probably be upstreamed. Otherwise if you build, then checkout a different commit, then build again you might have stale buildinfo.",
+      "parentUuid": "ab751dd2_179aa684",
+      "revId": "bfb89f0bad092dc32a42a66098796d4cd4aae018",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
