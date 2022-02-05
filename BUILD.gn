@@ -58,6 +58,7 @@ action("glslang_build_info") {
     changes_file,
     script,
     template_file,
+    ".git/HEAD",
   ]
   outputs = [ out_file ]
   args = [
@@ -67,11 +68,6 @@ action("glslang_build_info") {
     "-o",
     rebase_path(out_file, root_build_dir),
   ]
-
-  # Ensure that this action reruns when git HEAD moves
-  inputs += [ ".git/HEAD" ]
-  # The above makes it safe to ignore other .git/* accesses.
-  hermetic_action_ignored_prefixes = [ ".git/" ]
 }
 
 action("glslang_extension_headers") {
