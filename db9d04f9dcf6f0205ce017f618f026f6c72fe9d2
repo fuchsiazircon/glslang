@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ec4ef960_fe727950",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 21961
+      },
+      "writtenOn": "2023-10-13T20:12:14Z",
+      "side": 1,
+      "message": "It looks like this is a readonly repo.",
+      "revId": "db9d04f9dcf6f0205ce017f618f026f6c72fe9d2",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
