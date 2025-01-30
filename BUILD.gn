@@ -31,7 +31,6 @@
 # ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE
 # POSSIBILITY OF SUCH DAMAGE.
 
-import("//build/checkout.gni")
 import("//build_overrides/glslang.gni")
 
 # Both Chromium and Fuchsia use by default a set of warning errors
@@ -55,16 +54,6 @@ if (defined(is_fuchsia_tree) && is_fuchsia_tree) {
   _configs_to_add = [ "//build/config/compiler:no_chromium_code" ]
 }
 
-if (submodules) {
-  git_link_path_list = read_file(".git", "list lines")
-  git_link_path = git_link_path_list[0]
-  relative_git_dir_split = string_split(git_link_path)
-  relative_git_dir = relative_git_dir_split[1]
-  git_head = "${relative_git_dir}/HEAD"
-} else {
-  git_head = ".git/HEAD"
-}
-
 action("glslang_build_info") {
   script = "build_info.py"
 
@@ -77,7 +66,7 @@ action("glslang_build_info") {
     changes_file,
     script,
     template_file,
-    git_head,
+    ".git/HEAD",
   ]
   outputs = [ out_file ]
   args = [
